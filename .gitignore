@@ -1,0 +1,23 @@
+# .env
+# .vscode
+
+
+# #.pyc
+# _pycache__/
+
+# venv/
+# .streamlit/
+
+# dist/
+
+.env
+.vscode/
+
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.streamlit/
+
+dist/
