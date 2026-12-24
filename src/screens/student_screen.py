@@ -191,7 +191,7 @@ def student_dashboard():
             }
         stats_map[sid]['total_classes'] += 1
 
-        if logs.get('is_present'):
+        if log.get('is_present'):
             stats_map[sid]['attended_classes'] += 1
 
     cols = st.columns(2)
