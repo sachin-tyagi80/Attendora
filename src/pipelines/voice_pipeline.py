@@ -35,10 +35,10 @@ def identify_speaker(new_embedding, candidates_dict , threshold = 0.65):
             best_score = similarity
             best_sid = sid
 
-      if best_score >= threshold:
-         return best_sid, best_score
+   if best_score >= threshold:
+      return best_sid, best_score
 
-      return None , best_score 
+   return None , best_score 
 
 
 
@@ -66,6 +66,7 @@ def process_bulk_audio(audio_bytes , candidates_dict, threshold = 0.65):
 
       return identified_results
    except Exception as e:
-      st.error('Bulk process error')
+      # st.error('Bulk process error')
+      st.exception(e)
       return {}
 
