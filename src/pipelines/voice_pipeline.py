@@ -5,9 +5,23 @@ import librosa
 
 import streamlit as st
 
+# @st.cache_resource
+# def load_voice_encoder():
+#   return VoiceEncoder()
 @st.cache_resource
 def load_voice_encoder():
-  return VoiceEncoder()
+    import torch
+    original_load = torch.load
+
+    def patched_load(*args, **kwargs):
+        kwargs["weights_only"] = False
+        return original_load(*args, **kwargs)
+
+    torch.load = patched_load
+    try:
+        return VoiceEncoder()
+    finally:
+        torch.load = original_load
 
 
 def get_voice_embedding(audio_bytes):
