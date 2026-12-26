@@ -193,11 +193,11 @@ portals for managing subjects and attendance records.
 
 ## Live Demo
 
--   **Landing Page:** [Visit Attendora Website](YOUR_VERCEL_URL)
+-   **Landing Page:** [Visit Attendora Website](https://attendora-landing-page.vercel.app)
 -   **AI Attendance Application:** [Launch Attendora
     App](https://attendora-main.streamlit.app/)
 
-> Replace `YOUR_VERCEL_URL` with the actual deployed Vercel URL.
+> Replace `https://attendora-landing-page.vercel.app` with the actual deployed Vercel URL.
 
 ## Features
 
